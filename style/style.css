@@ -6,44 +6,49 @@
     font-optical-sizing: auto;
 
 }
-
-/* .main{
-    position:relative;
-    top:50px;
-    left:50px;
-  
-} */
-/* navbar related style */
-.banner-section {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+/* banner-section */
+.banner-image-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: visible; 
 }
 
-/* .micophone{
-    width:150px;
-    height:50px;
-    left:50%;
-    margin-left:-25px;
-    position: absolute;
-    top:50%;
-    margin-top:-25px;
-} */
-.hero-c {
-    background-image: url(../assets/hero-circle.png);
-    justify-content: center;
-    align-items: center;
+.hero-img {
+    width: 100%;
+    display: block;
+    height: auto;
 }
 
-/* .circle{
-    width:200px;
-    height:50px;
-    left:50%;
-    margin-left:-25px;
+
+.circle-img {
     position: absolute;
-    top:50%;
-    margin-top:-25px; 
-} */
+    top: 50%;
+    left: 50%;
+    transform: translate(-60%, -60%); 
+    width: 400px;
+    height: 400px; 
+    z-index: 1;
+}
+
+.mic-img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-73%, -65%); 
+    width: 140px; 
+    z-index: 2; 
+}
+.btn-new{
+    width: 70px;
+    height: 38px;
+    border-radius: 40px;
+    background-color: #00FF88;
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(150%, -600%); 
+    z-index: 2; 
+}
 
 .hero-bg {
     background-color: #412567;
@@ -81,14 +86,6 @@ li a {
     margin-top: 40px;
 
 }
-
-/* banner section  */
-.banner-section {
-    background-image: url(../assets/hero-bg.png);
-    height: 760px;
-}
-
-
 /* main related section */
 .grid-container {
     margin: 0 auto;
@@ -162,7 +159,11 @@ li a {
     background-repeat: no-repeat;
     width: 100%;
 }
-
+.banner-title-wave{
+    background: linear-gradient(to right, #ff00ff, #8000ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
 @media screen and (max-width:576px) {
     .grid-container {
         
@@ -172,23 +173,4 @@ li a {
         grid-template-rows: repeat(1, 200px) 
     }
 
-    #premium {
-        grid-row: span 2;
-    }
-
-    .footer {
-        grid-column: span 3;
-    }
-
-    .Mobile {
-        grid-column: span 2
-    }
-
-    .Gobal {
-        grid-column: span 2;
-    }
-
-    .Exclusive {
-        grid-column: span 2;
-    }
 }
